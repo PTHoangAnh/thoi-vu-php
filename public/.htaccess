@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# Chuyển tất cả request không phải file/folder thực tế về index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]

@@ -1,0 +1,26 @@
+# Dependencies
+vendor/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Uploads (ignore uploaded files but keep directory structure)
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/avatars/
+public/uploads/avatars/*
+!public/uploads/avatars/.gitkeep
+!public/uploads/covers/
+public/uploads/covers/*
+!public/uploads/covers/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

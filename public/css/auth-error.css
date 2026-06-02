@@ -1,0 +1,22 @@
+body {
+    background: radial-gradient(circle at 15% 20%, #d7f0e0 0%, #f9fbfa 45%, #ffffff 100%);
+    min-height: 100vh;
+}
+
+.auth-wrapper {
+    padding-bottom: 1.5rem;
+}
+
+.auth-container .card {
+    border-radius: 16px;
+}
+
+.auth-container .form-control {
+    border-radius: 10px;
+    border-color: #c8d9cf;
+}
+
+.auth-container .form-control:focus {
+    border-color: #33a06f;
+    box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.15);
+}
